@@ -1,6 +1,6 @@
 # awesome-cyber-bot
 
-<img width="502" height="536" alt="half" src="https://github.com/user-attachments/assets/56ccbe63-63ed-47f9-bc58-104e9ee66844" />
+<img width="360" height="360" alt="half" src="https://github.com/user-attachments/assets/56ccbe63-63ed-47f9-bc58-104e9ee66844" />
 
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/awesome-cyber-bot?style=for-the-badge&logo=github)](https://github.com/Iankulani/awesome-cyber-bot/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/Iankulani/awesome-cyber-bot?style=for-the-badge&logo=github)](https://github.com/Iankulani/awesome-cyber-bot/network)
@@ -20,11 +20,12 @@ At its core, the bot combines scanning tools, network automation, and cyber dril
 
 # Key Features
 
-1. Cybersecurity Scanning Engine
+# 1. Cybersecurity Scanning Engine
 
 Awesome-Cyber-Bot includes a robust scanning system capable of identifying vulnerabilities, misconfigurations, and potential threats across networks and systems.
 
-Capabilities:
+# Capabilities:
+
 Network scanning (IP ranges, ports, services)
 Vulnerability detection
 Host discovery
